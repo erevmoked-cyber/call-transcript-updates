@@ -1,8 +1,8 @@
 {
-  "version": "1.10.24",
-  "version_code": 193,
-  "apk": "call-transcript-1.10.24.apk",
-  "apk_url": "https://github.com/erevmoked-cyber/call-transcript-updates/releases/download/v1.10.24/call-transcript-1.10.24.apk",
-  "sha256": "20bfbfddc2cd3fdeff65c35d0cf886c6b3a494ec4c11f8ff15045a520d116d2e",
-  "release_notes": "בדיקת עדכון אוטומטי"
+  "version": "1.10.25",
+  "version_code": 194,
+  "apk": "call-transcript-1.10.25.apk",
+  "apk_url": "https://github.com/erevmoked-cyber/call-transcript-updates/releases/download/v1.10.25/call-transcript-1.10.25.apk",
+  "sha256": "4cbb7b712abed709460607a296068b71b4356d483f3966f7f0af129b052f5e60",
+  "release_notes": "מייל תיעוד עבודה קצר ועדכון אוטומטי"
 }
